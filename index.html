@@ -26,10 +26,13 @@
 
       <nav class="nav-tabs" aria-label="Chế độ xem">
         <button class="nav-tab active" data-view="play" id="tab-play">
-          <span>🎮</span> Luyện tập
+          <span>🎮</span> TOEIC Match
         </button>
         <button class="nav-tab" data-view="vocab" id="tab-vocab">
-          <span>📚</span> Kho từ vựng
+          <span>📚</span> Kho TOEIC
+        </button>
+        <button class="nav-tab" data-view="grade11" id="tab-grade11">
+          <span>🎓</span> Lớp 11
         </button>
       </nav>
 
@@ -172,6 +175,111 @@
       <div class="vocab-meta" id="vocab-meta">Hiển thị 120 từ</div>
       <section id="vocab-grid" class="vocab-grid"></section>
     </main>
+
+    <!-- GRADE 11 SUBSYSTEM VIEW -->
+    <section id="view-grade11" class="view" aria-label="Phân hệ Tiếng Anh Lớp 11">
+      <div class="g11-header-bar">
+        <div class="g11-subtabs" role="tablist" aria-label="Mục học Lớp 11">
+          <button type="button" class="g11-subtab active" data-g11tab="vocab" id="g11-tab-vocab">
+            📘 Từ vựng Lớp 11
+          </button>
+          <button type="button" class="g11-subtab" data-g11tab="grammar" id="g11-tab-grammar">
+            🧩 Ngữ pháp Lớp 11
+          </button>
+        </div>
+        <div class="g11-score-pill">
+          <span>⭐ Điểm Lớp 11:</span>
+          <strong id="g11-total-score">0</strong>
+        </div>
+      </div>
+
+      <!-- Grade 11 Vocabulary Panel -->
+      <div id="g11-vocab-panel" class="g11-panel active">
+        <section class="controls-card">
+          <div class="control-group" style="flex: 1.4 1 240px;">
+            <label>Trò chơi từ vựng</label>
+            <div class="segmented" role="group" aria-label="Chọn game từ vựng lớp 11">
+              <button type="button" class="seg-btn active" data-g11vmode="flash3s">⏱️ Ghi nhớ 3s (8 cặp)</button>
+              <button type="button" class="seg-btn" data-g11vmode="typing">⌨️ Gõ từ tiếng Anh</button>
+            </div>
+          </div>
+
+          <div class="control-group">
+            <label for="g11-vocab-topic">Unit theo SGK Lớp 11</label>
+            <select id="g11-vocab-topic">
+              <option value="all">Tất cả 10 Units</option>
+            </select>
+          </div>
+
+          <div class="control-group">
+            <label for="g11-vocab-level">Mức độ</label>
+            <select id="g11-vocab-level">
+              <option value="all">Tất cả mức độ</option>
+              <option value="basic">🌱 Lấy lại gốc (Cơ bản)</option>
+              <option value="standard">📘 Chuẩn Lớp 11</option>
+            </select>
+          </div>
+
+          <div class="control-actions">
+            <button type="button" id="g11-vocab-restart" class="btn-primary">
+              ↻ Bắt đầu ván mới
+            </button>
+          </div>
+        </section>
+
+        <div id="g11-vocab-status" class="context-banner">
+          <div class="context-badge">⏱️ Ghi nhớ 3 giây</div>
+          <div class="context-content">
+            Quan sát kỹ <strong>8 cặp từ</strong> trong 3 giây đầu, sau đó thẻ sẽ úp lại để bạn ghép cặp!
+          </div>
+        </div>
+
+        <section id="g11-vocab-board"></section>
+      </div>
+
+      <!-- Grade 11 Grammar Panel -->
+      <div id="g11-grammar-panel" class="g11-panel">
+        <section class="controls-card">
+          <div class="control-group" style="flex: 1.4 1 240px;">
+            <label>Trò chơi ngữ pháp</label>
+            <div class="segmented" role="group" aria-label="Chọn game ngữ pháp lớp 11">
+              <button type="button" class="seg-btn active" data-g11gmode="scramble">🧱 Sắp xếp thẻ từ</button>
+              <button type="button" class="seg-btn" data-g11gmode="quiz">⚡ Chọn mảnh ghép</button>
+            </div>
+          </div>
+
+          <div class="control-group">
+            <label for="g11-grammar-topic">Unit & Ngữ pháp SGK</label>
+            <select id="g11-grammar-topic">
+              <option value="all">Tất cả 10 Units</option>
+            </select>
+          </div>
+
+          <div class="control-group">
+            <label for="g11-grammar-level">Mức độ</label>
+            <select id="g11-grammar-level">
+              <option value="all">Tất cả mức độ</option>
+              <option value="basic">🌱 Lấy lại gốc (Cơ bản)</option>
+              <option value="standard">📘 Chuẩn Lớp 11</option>
+            </select>
+          </div>
+
+          <div class="control-actions">
+            <button type="button" id="g11-grammar-restart" class="btn-primary">
+              ↻ Làm mới bộ câu
+            </button>
+          </div>
+        </section>
+
+        <section class="grammar-guide-card" id="g11-grammar-guide">
+          <div class="guide-title" id="g11-guide-title">📚 Công thức & Mẹo nhanh Lớp 11</div>
+          <div class="guide-formula" id="g11-guide-formula"></div>
+          <div class="guide-tip" id="g11-guide-tip"></div>
+        </section>
+
+        <section id="g11-grammar-board"></section>
+      </div>
+    </section>
   </div>
 
   <!-- Round Summary Modal -->
@@ -221,6 +329,8 @@
   </div>
 
   <script defer src="data/toeic-vocab.js"></script>
+  <script defer src="data/grade11-data.js"></script>
   <script defer src="app.js"></script>
+  <script defer src="grade11.js"></script>
 </body>
 </html>

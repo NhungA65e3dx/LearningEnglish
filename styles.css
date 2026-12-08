@@ -1028,3 +1028,376 @@ input[type="search"]:focus {
     flex: 1;
   }
 }
+
+
+/* ===== GRADE 11 SUBSYSTEM ===== */
+.g11-header-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.g11-subtabs {
+  display: inline-flex;
+  gap: 6px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 5px;
+  border-radius: 14px;
+  box-shadow: var(--shadow-sm);
+}
+
+.g11-subtab {
+  border: none;
+  background: transparent;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-muted);
+  padding: 9px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.g11-subtab.active {
+  background: var(--primary);
+  color: #fff;
+  box-shadow: 0 3px 10px rgba(79, 70, 229, 0.25);
+}
+
+.g11-score-pill {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 8px 16px;
+  font-size: 13.5px;
+  color: var(--text-muted);
+  box-shadow: var(--shadow-sm);
+}
+
+.g11-score-pill strong {
+  color: var(--primary);
+  font-size: 15px;
+}
+
+.g11-panel {
+  display: none;
+}
+
+.g11-panel.active {
+  display: block;
+}
+
+/* 3s Countdown Bar */
+.countdown-bar-wrap {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px 14px;
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.countdown-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--warning);
+  white-space: nowrap;
+}
+
+.countdown-track {
+  flex: 1;
+  height: 10px;
+  background: var(--bg);
+  border-radius: 999px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+.countdown-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #f59e0b, #ef4444);
+  transition: width 0.1s linear;
+}
+
+/* Typing Game Card */
+.typing-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.typing-meta-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.typing-prompt-vi {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--vi-accent);
+  margin-bottom: 8px;
+}
+
+.typing-hint-line {
+  font-size: 13.5px;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.typing-input-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.typing-input {
+  flex: 1;
+  font-family: inherit;
+  font-size: 17px;
+  font-weight: 600;
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: 2px solid var(--border);
+  background: var(--surface-soft);
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+.typing-input:focus {
+  border-color: var(--primary);
+}
+
+.typing-input.correct {
+  border-color: var(--success);
+  background: var(--success-soft);
+}
+
+.typing-input.wrong {
+  border-color: var(--danger);
+  background: var(--danger-soft);
+}
+
+.typing-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.typing-feedback {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  font-size: 13.5px;
+  display: none;
+}
+
+.typing-feedback.show {
+  display: block;
+}
+
+.typing-feedback.ok {
+  background: var(--success-soft);
+  color: #14532d;
+  border: 1px solid #86efac;
+}
+
+.typing-feedback.err {
+  background: var(--danger-soft);
+  color: #7f1d1d;
+  border: 1px solid #fca5a5;
+}
+
+/* Grammar Guide Card */
+.grammar-guide-card {
+  background: linear-gradient(135deg, #eef2ff 0%, #f0fdfa 100%);
+  border: 1px solid #c7d2fe;
+  border-radius: 16px;
+  padding: 14px 18px;
+  margin-bottom: 16px;
+}
+
+.guide-title {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--primary);
+  margin-bottom: 4px;
+}
+
+.guide-formula {
+  font-family: "Plus Jakarta Sans", monospace;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.78);
+  padding: 6px 10px;
+  border-radius: 8px;
+  display: inline-block;
+  margin-bottom: 6px;
+}
+
+.guide-tip {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+/* Sentence Scramble Builder */
+.sentence-builder-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: var(--shadow-sm);
+}
+
+.builder-vi {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 14px;
+}
+
+.sentence-dropzone {
+  min-height: 68px;
+  background: var(--surface-soft);
+  border: 2px dashed #cbd5e1;
+  border-radius: 14px;
+  padding: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.sentence-dropzone.correct {
+  border-color: var(--success);
+  border-style: solid;
+  background: var(--success-soft);
+}
+
+.sentence-dropzone.wrong {
+  border-color: var(--danger);
+  border-style: solid;
+  background: var(--danger-soft);
+}
+
+.dropzone-placeholder {
+  font-size: 13.5px;
+  color: var(--text-muted);
+}
+
+.word-bank {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-bottom: 18px;
+}
+
+.word-chip {
+  font-family: inherit;
+  font-size: 14.5px;
+  font-weight: 700;
+  padding: 9px 14px;
+  border-radius: 11px;
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.12s ease, border-color 0.15s ease, background 0.15s ease;
+}
+
+.word-chip:hover:not(:disabled) {
+  transform: translateY(-2px);
+  border-color: var(--primary);
+  background: var(--primary-soft);
+}
+
+.word-chip.placed {
+  background: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+}
+
+.word-chip.used {
+  opacity: 0.32;
+  cursor: default;
+  transform: none;
+}
+
+/* Grammar Quiz Cards */
+.quiz-sentence {
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.5;
+  margin-bottom: 18px;
+}
+
+.quiz-options {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.quiz-opt-btn {
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  padding: 13px 16px;
+  border-radius: 12px;
+  border: 2px solid var(--border);
+  background: var(--surface-soft);
+  color: var(--text);
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.15s ease;
+}
+
+.quiz-opt-btn:hover:not(:disabled) {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+}
+
+.quiz-opt-btn.correct {
+  border-color: var(--success);
+  background: var(--success-soft);
+  color: #14532d;
+}
+
+.quiz-opt-btn.wrong {
+  border-color: var(--danger);
+  background: var(--danger-soft);
+  color: #7f1d1d;
+}
+
+@media (max-width: 600px) {
+  .quiz-options {
+    grid-template-columns: 1fr;
+  }
+  .typing-input-row {
+    flex-direction: column;
+  }
+}

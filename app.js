@@ -768,6 +768,10 @@
     });
     el.viewPlay.classList.toggle("active", viewName === "play");
     el.viewVocab.classList.toggle("active", viewName === "vocab");
+    const viewG11 = document.getElementById("view-grade11");
+    if (viewG11) {
+      viewG11.classList.toggle("active", viewName === "grade11");
+    }
     if (viewName === "vocab") {
       renderVocabBank();
     }
