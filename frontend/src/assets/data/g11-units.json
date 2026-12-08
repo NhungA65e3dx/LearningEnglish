@@ -1,0 +1,92 @@
+{
+  "unit1": {
+    "label": "Unit 1: A Long and Healthy Life",
+    "short": "Unit 1",
+    "viTitle": "Cuộc sống khỏe mạnh",
+    "icon": "🥗",
+    "grammarLabel": "Past Simple vs. Present Perfect (Quá khứ đơn & Hiện tại hoàn thành)",
+    "formula": "S + V2/ed (mốc thời gian) | S + have/has + V3/ed (kinh nghiệm, kéo dài đến hiện tại)",
+    "tip": "Dùng Past Simple với yesterday, ago, last..., in 2020; dùng Present Perfect với since, for, already, yet, ever."
+  },
+  "unit2": {
+    "label": "Unit 2: The Generation Gap",
+    "short": "Unit 2",
+    "viTitle": "Khoảng cách thế hệ",
+    "icon": "👨‍👩‍👧‍👦",
+    "grammarLabel": "Modal Verbs: must, have to, should (Động từ khuyết thiếu)",
+    "formula": "S + must / have to / should + V-inf",
+    "tip": "Must: bắt buộc chủ quan; Have to: bắt buộc do quy định; Mustn't: cấm đoán; Don't have to: không cần thiết."
+  },
+  "unit3": {
+    "label": "Unit 3: Cities of the Future",
+    "short": "Unit 3",
+    "viTitle": "Thành phố tương lai",
+    "icon": "🏙️",
+    "grammarLabel": "Stative Verbs & Linking Verbs (Động từ trạng thái & Động từ nối)",
+    "formula": "S + look / feel / sound / seem / smell / taste / become + Adj",
+    "tip": "Sau động từ nối dùng tính từ (Adj), không dùng trạng từ (Adv). Động từ trạng thái (know, believe, want...) thường không chia tiếp diễn."
+  },
+  "unit4": {
+    "label": "Unit 4: ASEAN and Viet Nam",
+    "short": "Unit 4",
+    "viTitle": "ASEAN và Việt Nam",
+    "icon": "🌏",
+    "grammarLabel": "Gerunds as Subjects & Objects (Danh động từ V-ing)",
+    "formula": "V-ing + V(số ít) ... | S + enjoy / avoid / suggest / mind / look forward to + V-ing",
+    "tip": "V-ing có thể làm chủ ngữ hoặc đứng sau các động từ/giới từ nhất định."
+  },
+  "unit5": {
+    "label": "Unit 5: Global Warming",
+    "short": "Unit 5",
+    "viTitle": "Sự nóng lên toàn cầu",
+    "icon": "🔥",
+    "grammarLabel": "Present & Past Participle Clauses (Mệnh đề phân từ V-ing / V3-ed)",
+    "formula": "V-ing (chủ động) / V3-ed (bị động), S + V ...",
+    "tip": "Dùng V-ing khi chủ ngữ tự thực hiện hành động; dùng V3/ed khi chủ ngữ chịu tác động (bị động)."
+  },
+  "unit6": {
+    "label": "Unit 6: Preserving Our Heritage",
+    "short": "Unit 6",
+    "viTitle": "Bảo tồn di sản",
+    "icon": "🏛️",
+    "grammarLabel": "To-infinitive Clauses (Mệnh đề nguyên mẫu có To)",
+    "formula": "S + V + to-V (mục đích) | the first / second / last / only + N + to-V",
+    "tip": "Dùng to-V để chỉ mục đích hoặc rút gọn mệnh đề quan hệ sau the first, the last, the only."
+  },
+  "unit7": {
+    "label": "Unit 7: Education Options for School-Leavers",
+    "short": "Unit 7",
+    "viTitle": "Lựa chọn học tập sau THPT",
+    "icon": "🎓",
+    "grammarLabel": "Perfect Gerunds & Perfect Participles (Having + V3/ed)",
+    "formula": "Having + V3/ed, S + V (quá khứ)",
+    "tip": "Having + V3/ed nhấn mạnh một hành động đã hoàn thành xong trước hành động chính."
+  },
+  "unit8": {
+    "label": "Unit 8: Becoming Independent",
+    "short": "Unit 8",
+    "viTitle": "Trở nên tự lập",
+    "icon": "🧭",
+    "grammarLabel": "Cleft Sentences (Câu chẻ nhấn mạnh)",
+    "formula": "It is / was + [thành phần nhấn mạnh] + that / who + ...",
+    "tip": "Dùng It is/was ... that/who ... để nhấn mạnh chủ ngữ, tân ngữ hoặc trạng ngữ."
+  },
+  "unit9": {
+    "label": "Unit 9: Social Issues",
+    "short": "Unit 9",
+    "viTitle": "Các vấn đề xã hội",
+    "icon": "🤝",
+    "grammarLabel": "Linking Words & Phrases (Từ nối: because, although, however, therefore...)",
+    "formula": "Because / Although + S + V | Because of / Despite + N/V-ing | However / Therefore",
+    "tip": "Because/Although đi với mệnh đề (S + V); Because of/Despite/In spite of đi với cụm danh từ hoặc V-ing."
+  },
+  "unit10": {
+    "label": "Unit 10: The Ecosystem",
+    "short": "Unit 10",
+    "viTitle": "Hệ sinh thái",
+    "icon": "🌿",
+    "grammarLabel": "Compound Nouns (Danh từ ghép)",
+    "formula": "N + N | Adj + N (ví dụ: biodiversity, food chain, national park, climate change)",
+    "tip": "Danh từ ghép gồm 2 từ kết hợp tạo nghĩa mới; khi chuyển sang số nhiều thường thêm -s vào danh từ chính đứng sau."
+  }
+}

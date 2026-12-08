@@ -1,0 +1,359 @@
+[
+  {
+    "id": "scr-u1-1",
+    "unit": "unit1",
+    "level": "basic",
+    "words": [
+      "I",
+      "watched",
+      "a",
+      "good",
+      "movie",
+      "yesterday."
+    ],
+    "vi": "Hôm qua tôi đã xem một bộ phim hay.",
+    "explain": "Có 'yesterday' -> dùng Quá khứ đơn: watched."
+  },
+  {
+    "id": "scr-u1-2",
+    "unit": "unit1",
+    "level": "basic",
+    "words": [
+      "She",
+      "has",
+      "finished",
+      "her",
+      "homework."
+    ],
+    "vi": "Cô ấy đã làm xong bài tập về nhà.",
+    "explain": "Hiện tại hoàn thành: has + V3/ed (finished)."
+  },
+  {
+    "id": "scr-u1-3",
+    "unit": "unit1",
+    "level": "standard",
+    "words": [
+      "She",
+      "has",
+      "lived",
+      "in",
+      "Ha Noi",
+      "since",
+      "2019."
+    ],
+    "vi": "Cô ấy đã sống ở Hà Nội từ năm 2019.",
+    "explain": "Hiện tại hoàn thành với 'since + mốc thời gian': has lived."
+  },
+  {
+    "id": "scr-u2-1",
+    "unit": "unit2",
+    "level": "basic",
+    "words": [
+      "We",
+      "should",
+      "drink",
+      "more",
+      "water."
+    ],
+    "vi": "Chúng ta nên uống nhiều nước hơn.",
+    "explain": "Lời khuyên: should + V-inf (drink)."
+  },
+  {
+    "id": "scr-u2-2",
+    "unit": "unit2",
+    "level": "basic",
+    "words": [
+      "You",
+      "must",
+      "wear",
+      "a",
+      "helmet."
+    ],
+    "vi": "Bạn phải đội mũ bảo hiểm.",
+    "explain": "Bắt buộc: must + V-inf (wear)."
+  },
+  {
+    "id": "scr-u2-3",
+    "unit": "unit2",
+    "level": "standard",
+    "words": [
+      "You",
+      "don't",
+      "have",
+      "to",
+      "wear",
+      "uniform",
+      "today."
+    ],
+    "vi": "Hôm nay bạn không cần phải mặc đồng phục.",
+    "explain": "'don't have to + V' nghĩa là không cần thiết."
+  },
+  {
+    "id": "scr-u3-1",
+    "unit": "unit3",
+    "level": "basic",
+    "words": [
+      "The",
+      "park",
+      "looks",
+      "very",
+      "clean."
+    ],
+    "vi": "Công viên trông rất sạch sẽ.",
+    "explain": "Sau động từ nối 'looks' dùng tính từ 'clean'."
+  },
+  {
+    "id": "scr-u3-2",
+    "unit": "unit3",
+    "level": "standard",
+    "words": [
+      "The",
+      "city",
+      "looks",
+      "bright",
+      "and",
+      "modern",
+      "at",
+      "night."
+    ],
+    "vi": "Thành phố trông rực rỡ và hiện đại vào ban đêm.",
+    "explain": "Sau động từ nối 'looks' dùng tính từ 'bright and modern'."
+  },
+  {
+    "id": "scr-u4-1",
+    "unit": "unit4",
+    "level": "basic",
+    "words": [
+      "Reading",
+      "books",
+      "is",
+      "very",
+      "useful."
+    ],
+    "vi": "Đọc sách rất có ích.",
+    "explain": "Danh động từ 'Reading books' làm chủ ngữ đi với 'is'."
+  },
+  {
+    "id": "scr-u4-2",
+    "unit": "unit4",
+    "level": "basic",
+    "words": [
+      "I",
+      "enjoy",
+      "listening",
+      "to",
+      "music."
+    ],
+    "vi": "Tôi thích nghe nhạc.",
+    "explain": "Sau 'enjoy' dùng V-ing (listening)."
+  },
+  {
+    "id": "scr-u4-3",
+    "unit": "unit4",
+    "level": "standard",
+    "words": [
+      "We",
+      "look",
+      "forward",
+      "to",
+      "visiting",
+      "ASEAN",
+      "countries."
+    ],
+    "vi": "Chúng tôi mong chờ được đến thăm các nước ASEAN.",
+    "explain": "Cụm 'look forward to + V-ing'."
+  },
+  {
+    "id": "scr-u5-1",
+    "unit": "unit5",
+    "level": "standard",
+    "words": [
+      "Walking",
+      "along",
+      "the",
+      "river,",
+      "we",
+      "saw",
+      "many",
+      "boats."
+    ],
+    "vi": "Khi đi bộ dọc bờ sông, chúng tôi thấy nhiều con thuyền.",
+    "explain": "Mệnh đề phân từ hiện tại 'Walking...' mang nghĩa chủ động."
+  },
+  {
+    "id": "scr-u5-2",
+    "unit": "unit5",
+    "level": "standard",
+    "words": [
+      "Burned",
+      "for",
+      "energy,",
+      "coal",
+      "releases",
+      "harmful",
+      "gases."
+    ],
+    "vi": "Khi bị đốt để tạo năng lượng, than đá thải ra khí độc.",
+    "explain": "Mang nghĩa bị động (than đá bị đốt) -> dùng V3/ed 'Burned'."
+  },
+  {
+    "id": "scr-u6-1",
+    "unit": "unit6",
+    "level": "basic",
+    "words": [
+      "We",
+      "save",
+      "water",
+      "to",
+      "protect",
+      "nature."
+    ],
+    "vi": "Chúng ta tiết kiệm nước để bảo vệ thiên nhiên.",
+    "explain": "'to protect' chỉ mục đích (để làm gì)."
+  },
+  {
+    "id": "scr-u6-2",
+    "unit": "unit6",
+    "level": "standard",
+    "words": [
+      "She",
+      "was",
+      "the",
+      "first",
+      "student",
+      "to",
+      "arrive",
+      "early."
+    ],
+    "vi": "Cô ấy là học sinh đầu tiên đến sớm.",
+    "explain": "Sau 'the first + danh từ' dùng 'to-infinitive' (to arrive)."
+  },
+  {
+    "id": "scr-u7-1",
+    "unit": "unit7",
+    "level": "standard",
+    "words": [
+      "Having",
+      "finished",
+      "her",
+      "homework,",
+      "Lan",
+      "went",
+      "to",
+      "sleep."
+    ],
+    "vi": "Sau khi đã làm xong bài tập, Lan đi ngủ.",
+    "explain": "'Having + V3/ed' diễn tả hành động hoàn tất trước hành động chính."
+  },
+  {
+    "id": "scr-u7-2",
+    "unit": "unit7",
+    "level": "standard",
+    "words": [
+      "Having",
+      "saved",
+      "enough",
+      "money,",
+      "he",
+      "bought",
+      "a",
+      "laptop."
+    ],
+    "vi": "Sau khi đã tiết kiệm đủ tiền, anh ấy mua laptop.",
+    "explain": "Hoàn thành việc tiết kiệm trước -> Having saved."
+  },
+  {
+    "id": "scr-u8-1",
+    "unit": "unit8",
+    "level": "basic",
+    "words": [
+      "It",
+      "is",
+      "Lan",
+      "who",
+      "helps",
+      "me."
+    ],
+    "vi": "Chính Lan là người giúp đỡ tôi.",
+    "explain": "Câu chẻ cơ bản: It is + Tên người + who + V."
+  },
+  {
+    "id": "scr-u8-2",
+    "unit": "unit8",
+    "level": "standard",
+    "words": [
+      "It",
+      "was",
+      "my",
+      "mother",
+      "who",
+      "taught",
+      "me",
+      "cooking."
+    ],
+    "vi": "Chính mẹ tôi là người đã dạy tôi nấu ăn.",
+    "explain": "Câu chẻ nhấn mạnh chủ ngữ chỉ người: It was + S + who..."
+  },
+  {
+    "id": "scr-u9-1",
+    "unit": "unit9",
+    "level": "basic",
+    "words": [
+      "Although",
+      "it",
+      "rained,",
+      "we",
+      "went",
+      "to",
+      "school."
+    ],
+    "vi": "Mặc dù trời mưa, chúng tôi vẫn đi học.",
+    "explain": "'Although + mệnh đề' diễn tả sự tương phản."
+  },
+  {
+    "id": "scr-u9-2",
+    "unit": "unit9",
+    "level": "standard",
+    "words": [
+      "Because",
+      "of",
+      "the",
+      "noise,",
+      "I",
+      "couldn't",
+      "sleep."
+    ],
+    "vi": "Vì tiếng ồn, tôi không thể ngủ được.",
+    "explain": "'Because of + cụm danh từ' (the noise)."
+  },
+  {
+    "id": "scr-u10-1",
+    "unit": "unit10",
+    "level": "basic",
+    "words": [
+      "National",
+      "parks",
+      "protect",
+      "wild",
+      "animals."
+    ],
+    "vi": "Các vườn quốc gia bảo vệ động vật hoang dã.",
+    "explain": "'National park' là danh từ ghép (vườn quốc gia)."
+  },
+  {
+    "id": "scr-u10-2",
+    "unit": "unit10",
+    "level": "standard",
+    "words": [
+      "Climate",
+      "change",
+      "affects",
+      "the",
+      "marine",
+      "food",
+      "chain."
+    ],
+    "vi": "Biến đổi khí hậu ảnh hưởng đến chuỗi thức ăn biển.",
+    "explain": "'Climate change' và 'food chain' là các danh từ ghép Unit 10."
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "office": {
+    "label": "Văn phòng & Kinh doanh",
+    "icon": "💼"
+  },
+  "finance": {
+    "label": "Tài chính & Ngân hàng",
+    "icon": "💰"
+  },
+  "hr": {
+    "label": "Nhân sự & Tuyển dụng",
+    "icon": "👥"
+  },
+  "marketing": {
+    "label": "Tiếp thị & Bán hàng",
+    "icon": "📈"
+  },
+  "logistics": {
+    "label": "Vận chuyển & Sản xuất",
+    "icon": "🚚"
+  },
+  "travel": {
+    "label": "Du lịch & Khách sạn",
+    "icon": "✈️"
+  }
+}

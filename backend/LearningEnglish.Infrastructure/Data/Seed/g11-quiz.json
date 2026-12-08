@@ -1,0 +1,254 @@
+[
+  {
+    "id": "qz-u1-1",
+    "unit": "unit1",
+    "level": "basic",
+    "sentence": "I ______ my friend at the park yesterday afternoon.",
+    "options": [
+      "meet",
+      "met",
+      "have met",
+      "meeting"
+    ],
+    "answer": "met",
+    "explain": "Có 'yesterday afternoon' -> Quá khứ đơn 'met'."
+  },
+  {
+    "id": "qz-u1-2",
+    "unit": "unit1",
+    "level": "standard",
+    "sentence": "My family ______ in this neighborhood since I was five.",
+    "options": [
+      "lived",
+      "has lived",
+      "is living",
+      "lives"
+    ],
+    "answer": "has lived",
+    "explain": "Có 'since + mệnh đề quá khứ' -> Hiện tại hoàn thành 'has lived'."
+  },
+  {
+    "id": "qz-u2-1",
+    "unit": "unit2",
+    "level": "basic",
+    "sentence": "You look tired. You ______ go to bed early tonight.",
+    "options": [
+      "should",
+      "mustn't",
+      "don't have to",
+      "can't"
+    ],
+    "answer": "should",
+    "explain": "'should' dùng để khuyên ai đó nên làm gì."
+  },
+  {
+    "id": "qz-u2-2",
+    "unit": "unit2",
+    "level": "standard",
+    "sentence": "You ______ touch those ancient statues; it's strictly forbidden.",
+    "options": [
+      "don't have to",
+      "mustn't",
+      "should",
+      "needn't"
+    ],
+    "answer": "mustn't",
+    "explain": "'mustn't' mang nghĩa cấm đoán."
+  },
+  {
+    "id": "qz-u3-1",
+    "unit": "unit3",
+    "level": "basic",
+    "sentence": "The fresh air in the morning feels ______.",
+    "options": [
+      "good",
+      "well",
+      "goodly",
+      "betterly"
+    ],
+    "answer": "good",
+    "explain": "Sau động từ nối 'feels' dùng tính từ 'good'."
+  },
+  {
+    "id": "qz-u3-2",
+    "unit": "unit3",
+    "level": "standard",
+    "sentence": "Despite the busy schedule, Nam always seems ______.",
+    "options": [
+      "calmly",
+      "calm",
+      "calmness",
+      "calmed"
+    ],
+    "answer": "calm",
+    "explain": "Sau động từ nối 'seems' dùng tính từ 'calm'."
+  },
+  {
+    "id": "qz-u4-1",
+    "unit": "unit4",
+    "level": "basic",
+    "sentence": "My sister enjoys ______ pictures in her free time.",
+    "options": [
+      "draw",
+      "to draw",
+      "drawing",
+      "drew"
+    ],
+    "answer": "drawing",
+    "explain": "Sau 'enjoy' luôn dùng V-ing (drawing)."
+  },
+  {
+    "id": "qz-u4-2",
+    "unit": "unit4",
+    "level": "standard",
+    "sentence": "Minh suggested ______ public transport to reduce traffic jams.",
+    "options": [
+      "use",
+      "to use",
+      "using",
+      "used"
+    ],
+    "answer": "using",
+    "explain": "Cấu trúc 'suggest + V-ing'."
+  },
+  {
+    "id": "qz-u5-1",
+    "unit": "unit5",
+    "level": "standard",
+    "sentence": "______ by millions of tourists every year, Ha Long Bay is famous.",
+    "options": [
+      "Visiting",
+      "Visited",
+      "To visit",
+      "Visit"
+    ],
+    "answer": "Visited",
+    "explain": "Mang nghĩa bị động (được tham quan) -> dùng V3/ed 'Visited'."
+  },
+  {
+    "id": "qz-u5-2",
+    "unit": "unit5",
+    "level": "standard",
+    "sentence": "______ on the balcony, she enjoyed the cool evening breeze.",
+    "options": [
+      "Standing",
+      "Stood",
+      "Stand",
+      "To standing"
+    ],
+    "answer": "Standing",
+    "explain": "Hành động chủ động của chủ ngữ 'she' -> dùng V-ing."
+  },
+  {
+    "id": "qz-u6-1",
+    "unit": "unit6",
+    "level": "basic",
+    "sentence": "I study hard ______ pass the final exam.",
+    "options": [
+      "to",
+      "for",
+      "of",
+      "at"
+    ],
+    "answer": "to",
+    "explain": "Dùng 'to + V' để chỉ mục đích."
+  },
+  {
+    "id": "qz-u6-2",
+    "unit": "unit6",
+    "level": "standard",
+    "sentence": "Neil Armstrong was the first person ______ on the moon.",
+    "options": [
+      "walking",
+      "walked",
+      "to walk",
+      "walk"
+    ],
+    "answer": "to walk",
+    "explain": "Sau 'the first person' dùng 'to-infinitive' (to walk)."
+  },
+  {
+    "id": "qz-u7-1",
+    "unit": "unit7",
+    "level": "standard",
+    "sentence": "______ all the instructions carefully, he started assembling the robot.",
+    "options": [
+      "Having read",
+      "Reading",
+      "Read",
+      "To read"
+    ],
+    "answer": "Having read",
+    "explain": "Hành động đọc hướng dẫn hoàn tất trước khi lắp ráp -> Having + V3/ed."
+  },
+  {
+    "id": "qz-u8-1",
+    "unit": "unit8",
+    "level": "standard",
+    "sentence": "It was my English teacher ______ encouraged me to join the contest.",
+    "options": [
+      "which",
+      "whom",
+      "who",
+      "whose"
+    ],
+    "answer": "who",
+    "explain": "Câu chẻ nhấn mạnh chủ ngữ chỉ người dùng 'who' hoặc 'that'."
+  },
+  {
+    "id": "qz-u9-1",
+    "unit": "unit9",
+    "level": "basic",
+    "sentence": "______ it was raining heavily, they still went to school.",
+    "options": [
+      "Because",
+      "Although",
+      "Despite",
+      "Because of"
+    ],
+    "answer": "Although",
+    "explain": "'Although + mệnh đề' diễn tả sự tương phản (Mặc dù...)."
+  },
+  {
+    "id": "qz-u9-2",
+    "unit": "unit9",
+    "level": "standard",
+    "sentence": "Many teens feel stressed ______ peer pressure at school.",
+    "options": [
+      "because",
+      "although",
+      "because of",
+      "however"
+    ],
+    "answer": "because of",
+    "explain": "'peer pressure' là cụm danh từ nên dùng 'because of'."
+  },
+  {
+    "id": "qz-u10-1",
+    "unit": "unit10",
+    "level": "basic",
+    "sentence": "Cuc Phuong is a famous ______ in Viet Nam.",
+    "options": [
+      "national park",
+      "park national",
+      "nationally park",
+      "nation parks"
+    ],
+    "answer": "national park",
+    "explain": "Danh từ ghép đúng là 'national park' (vườn quốc gia)."
+  },
+  {
+    "id": "qz-u10-2",
+    "unit": "unit10",
+    "level": "standard",
+    "sentence": "Protecting ______ helps keep the natural balance of the ecosystem.",
+    "options": [
+      "biodiversity",
+      "bio-diverse",
+      "diverse-bio",
+      "biodiversities"
+    ],
+    "answer": "biodiversity",
+    "explain": "'biodiversity' (đa dạng sinh học) là danh từ không đếm được."
+  }
+]
