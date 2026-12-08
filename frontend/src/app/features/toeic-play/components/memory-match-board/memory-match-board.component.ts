@@ -1,6 +1,6 @@
 import { Component, EventEmitter, Input, Output } from '@angular/core';
-import { FlipCardData } from '../../../core/models/learning.models';
-import { FlipCardComponent } from '../../../shared/components/flip-card/flip-card.component';
+import { FlipCardData } from '../../../../core/models/learning.models';
+import { FlipCardComponent } from '../../../../shared/components/flip-card/flip-card.component';
 
 @Component({
   selector: 'app-memory-match-board',

@@ -1,6 +1,6 @@
 import { Component, EventEmitter, Input, OnChanges, Output, SimpleChanges, inject, signal } from '@angular/core';
-import { G11ScrambleSentence, G11Unit } from '../../../core/models/learning.models';
-import { AudioService } from '../../../core/services/audio.service';
+import { G11ScrambleSentence, G11Unit } from '../../../../core/models/learning.models';
+import { AudioService } from '../../../../core/services/audio.service';
 
 interface BankChip {
   text: string;

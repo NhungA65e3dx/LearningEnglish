@@ -11,7 +11,7 @@ Nền tảng học từ vựng TOEIC và Tiếng Anh Lớp 11 tương tác, đư
 
 ```text
 Learning English/
-├── frontend/                              # Angular 19 SPA
+├── frontend/                              # Angular 19 SPA (http://localhost:4200)
 │   ├── src/app/
 │   │   ├── core/                          # Models, ApiService, AudioService, ProgressService
 │   │   ├── shared/components/             # Header, ContextBanner, FlipCard, SummaryModal
@@ -20,11 +20,11 @@ Learning English/
 │   │       ├── vocab-bank/                # VocabBankPage, VocabCard
 │   │       └── grade11/                   # Flash3s, Typing, GrammarScramble, GrammarQuiz
 │   └── src/assets/data/                   # Dữ liệu JSON fallback khi chạy FE độc lập
-├── backend/                               # .NET 8 Solution
+├── backend/                               # .NET 8 Solution (http://localhost:5000)
 │   ├── LearningEnglish.sln
 │   ├── LearningEnglish.Core/              # Entities, DTOs
 │   ├── LearningEnglish.Infrastructure/    # AppDbContext, EF Migrations, DbSeeder, Seed/*.json
-│   └── LearningEnglish.Api/               # Controllers, Program.cs, appsettings.json
+│   └── LearningEnglish.Api/               # Controllers, Program.cs, Properties/launchSettings.json
 ├── database/
 │   └── migrations/
 │       └── 001_initial_schema.sql         # DDL MySQL tham chiếu tương ứng EF Migration
@@ -36,50 +36,79 @@ Learning English/
 
 ## 2. Yêu cầu môi trường (Prerequisites)
 
-- **Node.js**: `>= 20.x` và `npm`
-- **Angular CLI**: `npm install -g @angular/cli@19`
-- **.NET SDK**: `8.0` (`dotnet --version`)
-- **MySQL Server**: `8.0+` đang chạy ở `localhost:3306`
+Trước khi chạy đầy đủ cả **BE + FE + MySQL**, hãy đảm bảo máy đã cài:
+
+| Công cụ | Phiên bản | Kiểm tra nhanh | Cài đặt nhanh (macOS / Homebrew) |
+|---|---|---|---|
+| **Node.js & npm** | `>= 20.x` | `node -v && npm -v` | `brew install node` |
+| **.NET SDK** | `8.0.x` | `dotnet --version` | `brew install --cask dotnet-sdk` (hoặc tải từ [dotnet.microsoft.com](https://dotnet.microsoft.com/download/dotnet/8.0)) |
+| **EF Core CLI** | `8.x` | `dotnet ef --version` | `dotnet tool install --global dotnet-ef --version 8.*` |
+| **MySQL Server** | `8.0+` | `mysql --version` | `brew install mysql && brew services start mysql` |
 
 ---
 
-## 3. Hướng dẫn cài đặt & chạy dự án
+## 3. Hướng dẫn chạy đầy đủ cả Backend và Frontend
 
-### Bước 1: Cấu hình MySQL & Chạy Migration
+### Bước 1: Cấu hình kết nối MySQL & Chạy Migration
 
-1. Cập nhật chuỗi kết nối MySQL trong `backend/LearningEnglish.Api/appsettings.json`:
+1. Đảm bảo MySQL Server đang chạy tại `localhost:3306`.
+2. Mở file `backend/LearningEnglish.Api/appsettings.json` và thay `your_password` bằng mật khẩu MySQL của bạn:
    ```json
    "ConnectionStrings": {
      "DefaultConnection": "Server=localhost;Port=3306;Database=learning_english;User=root;Password=YOUR_PASSWORD;"
    }
    ```
-2. Áp dụng Migration để tạo database và các bảng trong MySQL:
+3. Chạy EF Core Migration để tạo database `learning_english` và toàn bộ các bảng:
    ```bash
    cd backend
    export LEARNING_ENGLISH_MYSQL_CONN="Server=localhost;Port=3306;Database=learning_english;User=root;Password=YOUR_PASSWORD;"
    dotnet ef database update --project LearningEnglish.Infrastructure --startup-project LearningEnglish.Api
    ```
-   > **Ghi chú:** Khi chạy `LearningEnglish.Api` ở môi trường `Development`, `Program.cs` cũng tự động gọi `db.Database.MigrateAsync()` và `DbSeeder.SeedAsync(...)` để nạp toàn bộ dữ liệu TOEIC & Lớp 11 vào MySQL. Bạn cũng có thể tham khảo DDL thuần tại `database/migrations/001_initial_schema.sql`.
+   > **Ghi chú:**
+   > - Nếu muốn chạy bằng SQL thuần, bạn có thể import file `database/migrations/001_initial_schema.sql` vào MySQL.
+   > - Khi chạy Backend ở bước 2, `Program.cs` cũng sẽ tự động kiểm tra migration (`MigrateAsync`) và nạp toàn bộ dữ liệu mẫu (`DbSeeder.SeedAsync`) vào MySQL nếu bảng đang trống.
 
-### Bước 2: Chạy Backend (.NET 8 Web API)
+---
+
+### Bước 2: Chạy đồng thời cả BE và FE (Mở 2 Terminal song song)
+
+#### Terminal 1 — Chạy Backend (.NET 8 Web API)
 
 ```bash
 cd backend/LearningEnglish.Api
 dotnet restore
 dotnet run
 ```
-- API mặc định lắng nghe tại `http://localhost:5000` (hoặc port cấu hình trong `Properties/launchSettings.json`).
-- Swagger UI: `http://localhost:5000/swagger`
 
-### Bước 3: Chạy Frontend (Angular 19)
+Khi thành công, terminal sẽ hiển thị:
+- API đang chạy tại: `http://localhost:5000`
+- Mở trình duyệt kiểm tra Swagger UI: `http://localhost:5000/swagger`
+
+#### Terminal 2 — Chạy Frontend (Angular 19)
 
 ```bash
 cd frontend
 npm install
 npm start
 ```
-- Ứng dụng chạy tại `http://localhost:4200`.
-- Lưu ý: Nếu chưa bật Backend, `ApiService` có cơ chế fallback đọc từ `src/assets/data/*.json` và lưu tiến độ tạm vào `localStorage` để vẫn có thể xem trước giao diện.
+
+Khi thành công, terminal sẽ hiển thị:
+- Ứng dụng Angular đang chạy tại: `http://localhost:4200`
+- Mở trình duyệt truy cập `http://localhost:4200`. Frontend sẽ tự động gọi API tới `http://localhost:5000/api` (cấu hình trong `frontend/src/environments/environment.ts`).
+
+---
+
+### Chạy nhanh chỉ Frontend (không cần bật .NET / MySQL)
+
+Nếu bạn chỉ muốn xem trước giao diện hoặc chưa cài .NET SDK / MySQL, chỉ cần chạy:
+
+```bash
+cd frontend
+npm install
+npm start
+```
+
+`ApiService` được tích hợp sẵn cơ chế fallback: khi không kết nối được tới `http://localhost:5000/api`, ứng dụng sẽ tự động đọc dữ liệu từ `frontend/src/assets/data/*.json` và lưu tiến độ tạm vào `localStorage`.
 
 ---
 
@@ -105,3 +134,16 @@ Các component được tách độc lập và tối ưu layout theo 3 ngưỡng
 - **Desktop (`>= 961px`)**: Bố cục nhiều cột (3 cột cho Kho từ vựng, 4 cột cho Lật thẻ, 2 cột song song cho Ghép cột).
 - **Tablet (`601px - 960px`)**: Header thu gọn hợp lý, lưới thẻ tự co về 2–3 cột.
 - **Mobile (`<= 600px`)**: Toolbar & Controls tự xuống dòng, nút bấm full-width dễ chạm, lưới Lật thẻ 2 cột, trắc nghiệm 1 cột.
+
+---
+
+## 6. Xử lý lỗi thường gặp (Troubleshooting)
+
+- **Lỗi `dotnet: command not found` hoặc `dotnet ef: command not found`**:
+  Cài .NET 8 SDK và thêm `~/.dotnet/tools` vào `PATH` (`export PATH="$PATH:$HOME/.dotnet/tools"`).
+- **Lỗi kết nối MySQL (`Access denied` / `Unable to connect`)**:
+  Kiểm tra MySQL đã khởi động chưa và mật khẩu trong `backend/LearningEnglish.Api/appsettings.json` có khớp với tài khoản MySQL local hay không.
+- **Lỗi CORS khi gọi API từ Angular**:
+  Kiểm tra mục `Cors:AllowedOrigins` trong `backend/LearningEnglish.Api/appsettings.json` có chứa `http://localhost:4200` hay không.
+- **Lỗi port `5000` bị chiếm trên macOS (AirPlay Receiver)**:
+  Nếu port `5000` đã bị macOS sử dụng, đổi `applicationUrl` trong `backend/LearningEnglish.Api/Properties/launchSettings.json` sang `http://localhost:5050` và cập nhật `apiUrl` trong `frontend/src/environments/environment.ts` thành `http://localhost:5050/api`.

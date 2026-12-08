@@ -1,5 +1,5 @@
 import { Component, EventEmitter, Input, Output } from '@angular/core';
-import { ToeicTopic, ToeicWord } from '../../../core/models/learning.models';
+import { ToeicTopic, ToeicWord } from '../../../../core/models/learning.models';
 
 @Component({
   selector: 'app-vocab-card',

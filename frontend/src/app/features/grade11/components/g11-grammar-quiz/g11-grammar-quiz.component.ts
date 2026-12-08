@@ -1,6 +1,6 @@
 import { Component, EventEmitter, Input, OnChanges, Output, SimpleChanges, inject, signal } from '@angular/core';
-import { G11QuizItem, G11Unit } from '../../../core/models/learning.models';
-import { AudioService } from '../../../core/services/audio.service';
+import { G11QuizItem, G11Unit } from '../../../../core/models/learning.models';
+import { AudioService } from '../../../../core/services/audio.service';
 
 @Component({
   selector: 'app-g11-grammar-quiz',

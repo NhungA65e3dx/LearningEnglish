@@ -1,7 +1,7 @@
 import { Component, EventEmitter, Input, OnChanges, Output, SimpleChanges, inject, signal } from '@angular/core';
 import { FormsModule } from '@angular/forms';
-import { G11Unit, G11Vocab } from '../../../core/models/learning.models';
-import { AudioService } from '../../../core/services/audio.service';
+import { G11Unit, G11Vocab } from '../../../../core/models/learning.models';
+import { AudioService } from '../../../../core/services/audio.service';
 
 @Component({
   selector: 'app-g11-vocab-typing',
@@ -13,7 +13,8 @@ import { AudioService } from '../../../core/services/audio.service';
         <h3>🎉 Hoàn thành bộ {{ questions().length }} từ vựng Lớp 11!</h3>
         <button type="button" class="btn-primary" (click)="startRound()">↻ Chơi lượt mới</button>
       </div>
-    } @else if (currentWord(); as word) {
+    } @else {
+      @if (currentWord(); as word) {
       <div class="typing-card">
         <div class="typing-meta-row">
           <span>
@@ -68,6 +69,7 @@ import { AudioService } from '../../../core/services/audio.service';
           </div>
         }
       </div>
+      }
     }
   `,
   styles: [`

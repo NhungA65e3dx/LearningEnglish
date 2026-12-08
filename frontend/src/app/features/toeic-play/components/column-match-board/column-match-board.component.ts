@@ -1,5 +1,5 @@
 import { Component, EventEmitter, Input, Output } from '@angular/core';
-import { ToeicWord } from '../../../core/models/learning.models';
+import { ToeicWord } from '../../../../core/models/learning.models';
 
 @Component({
   selector: 'app-column-match-board',

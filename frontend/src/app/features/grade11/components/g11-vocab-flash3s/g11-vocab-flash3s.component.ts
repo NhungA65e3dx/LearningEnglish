@@ -1,8 +1,8 @@
 import { Component, EventEmitter, Input, OnChanges, OnDestroy, Output, SimpleChanges, inject, signal } from '@angular/core';
-import { BannerKind, FlipCardData, G11Vocab } from '../../../core/models/learning.models';
-import { AudioService } from '../../../core/services/audio.service';
-import { ContextBannerComponent } from '../../../shared/components/context-banner/context-banner.component';
-import { FlipCardComponent } from '../../../shared/components/flip-card/flip-card.component';
+import { BannerKind, FlipCardData, G11Vocab } from '../../../../core/models/learning.models';
+import { AudioService } from '../../../../core/services/audio.service';
+import { ContextBannerComponent } from '../../../../shared/components/context-banner/context-banner.component';
+import { FlipCardComponent } from '../../../../shared/components/flip-card/flip-card.component';
 
 @Component({
   selector: 'app-g11-vocab-flash3s',

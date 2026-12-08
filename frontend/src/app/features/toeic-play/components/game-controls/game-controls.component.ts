@@ -1,6 +1,6 @@
 import { Component, EventEmitter, Input, Output } from '@angular/core';
 import { FormsModule } from '@angular/forms';
-import { ToeicGameMode, ToeicTopic } from '../../../core/models/learning.models';
+import { ToeicGameMode, ToeicTopic } from '../../../../core/models/learning.models';
 
 @Component({
   selector: 'app-game-controls',
