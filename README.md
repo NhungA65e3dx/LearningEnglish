@@ -20,7 +20,7 @@ Learning English/
 │   │       ├── vocab-bank/                # VocabBankPage, VocabCard
 │   │       └── grade11/                   # Flash3s, Typing, GrammarScramble, GrammarQuiz
 │   └── src/assets/data/                   # Dữ liệu JSON fallback khi chạy FE độc lập
-├── backend/                               # .NET 8 Solution (http://localhost:5000)
+├── backend/                               # .NET 8 Solution (http://localhost:5050)
 │   ├── LearningEnglish.sln
 │   ├── LearningEnglish.Core/              # Entities, DTOs
 │   ├── LearningEnglish.Infrastructure/    # AppDbContext, EF Migrations, DbSeeder, Seed/*.json
@@ -81,8 +81,8 @@ dotnet run
 ```
 
 Khi thành công, terminal sẽ hiển thị:
-- API đang chạy tại: `http://localhost:5000`
-- Mở trình duyệt kiểm tra Swagger UI: `http://localhost:5000/swagger`
+- API đang chạy tại: `http://localhost:5050`
+- Mở trình duyệt kiểm tra Swagger UI: `http://localhost:5050/swagger`
 
 #### Terminal 2 — Chạy Frontend (Angular 19)
 
@@ -94,7 +94,7 @@ npm start
 
 Khi thành công, terminal sẽ hiển thị:
 - Ứng dụng Angular đang chạy tại: `http://localhost:4200`
-- Mở trình duyệt truy cập `http://localhost:4200`. Frontend sẽ tự động gọi API tới `http://localhost:5000/api` (cấu hình trong `frontend/src/environments/environment.ts`).
+- Mở trình duyệt truy cập `http://localhost:4200`. Frontend sẽ tự động gọi API tới `http://localhost:5050/api` (cấu hình trong `frontend/src/environments/environment.ts`).
 
 ---
 
@@ -108,7 +108,7 @@ npm install
 npm start
 ```
 
-`ApiService` được tích hợp sẵn cơ chế fallback: khi không kết nối được tới `http://localhost:5000/api`, ứng dụng sẽ tự động đọc dữ liệu từ `frontend/src/assets/data/*.json` và lưu tiến độ tạm vào `localStorage`.
+`ApiService` được tích hợp sẵn cơ chế fallback: khi không kết nối được tới `http://localhost:5050/api`, ứng dụng sẽ tự động đọc dữ liệu từ `frontend/src/assets/data/*.json` và lưu tiến độ tạm vào `localStorage`.
 
 ---
 
