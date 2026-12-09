@@ -43,8 +43,9 @@ Vào mục **Environment Variables** và thêm:
 > **Lưu ý:** Không bao giờ commit mật khẩu Aiven vào `appsettings.json` hoặc `appsettings.Production.json`. Chỉ nhập qua **Environment Variables** của Render.
 
 ### Kiểm tra sau khi deploy Render xong
-- Health check: `https://learning-english-api.onrender.com/health` → trả về `{"status":"ok"}`
-- API dữ liệu: `https://learning-english-api.onrender.com/api/Grade11/units` → trả về 10 Unit từ Aiven.
+- Health check: `https://learning-english-api-winh.onrender.com/health` → trả về `{"status":"ok"}`
+- Swagger UI: `https://learning-english-api-winh.onrender.com/swagger`
+- API dữ liệu: `https://learning-english-api-winh.onrender.com/api/Grade11/units` → trả về 10 Unit từ Aiven.
 
 ---
 
