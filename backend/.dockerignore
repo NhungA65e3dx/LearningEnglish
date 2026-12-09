@@ -1,0 +1,8 @@
+**/bin/
+**/obj/
+**/.vs/
+**/.DS_Store
+**/appsettings.Development.json
+Library/
+.git/
+.gitignore
